@@ -45,4 +45,16 @@ Pricing can be done based on following things
 
 #### Price and revenue optimization
 
+1. rapid changes in prices
+2. it guides on how prices should change
+3. goal is to establish a position in market
+
+ 
+
+1. how a product should be prices relative to the market
+2. determines price for future
+3. sets contraint within pricing and revenue
+4. analytical technique can be used
+5. pricing  = long run marginal product cost + ROi capital necesarry to produce the product
+
  
