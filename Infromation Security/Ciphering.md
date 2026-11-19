@@ -120,20 +120,20 @@ Message  W  Z  U  S  A  A  L
   2. take 2 large prime no. , p and q
   3. n = p * q
   4. phi(n) = (p-1) * (q-1)
-  5. public key = e 
+  5. public key = e
     1. 1 < e < phi(n)
     2. gcd(e,phi(n)) = 1
   6. private key = multiplicate inverse of e in mod phi(n)
-
-13. Chineese remainder theorem   x = a (mod m) = b (mod n) = c (mod o) 
+2. Chineese remainder theorem   x = a (mod m) = b (mod n) = c (mod o)
   1. theorem to find a number if the remainders are given when the number is divided by some other numbers
   2. applicable when all divisors pair have gcd = 1
     1. gcd(m,n) = gcd(m,o) = gcd(n,o) = 1
   3. M = m*n*o
     1. M_i = M / m_i
-  4. find multiplicative inverse z for each M_i mode m_i
+  4. find multiplicative inverse z for each M_i mod m_i
     1. M_m*z_m = 1 (mod m)
     2. M_n*z_n = 1 (mod n)
     3. M_o*z_o = 1 (mod 0)
+    4. sum(a_i*M_i*z_i) mod(M) = x
 
  
