@@ -1,4 +1,6 @@
-# Stationality Expected
+# Stationality
+
+Expected
 
 1. Mean :
 
@@ -35,19 +37,23 @@ $$
   2. E(Xt) = constant
 7. Type of stationary
   1. weak : constant mean and varience, cov and corr being function of time-diff only
-    1. $$ \gamma_k = Y_{t,t+k} $$
-  2. strict/strong : prob dist doesnt change over t, it has same joint dist. prob. rg. : iid white noise
-  3. if Xr is gaussian TS
-8. mean,variance is constant and cov,corr independent of t for any lag k
-9. Zero-mean models
+
+$$
+\gamma_k = Y_{t,t+k}
+$$
+
+2. mean,variance is constant and cov,corr independent of t for any lag k
+3. Zero-mean models
   1. IID noise
   2. binary process
   3. random walk :
-    $$
-    S_t = \sum_{i = 1}^{t} X_i 
-    \newline
-    S_0 = 0
-    $$
-  4. simple symetric random walk : when in random walk Xt is binary
+
+$$
+S_t = \sum_{i = 1}^{t} X_i 
+\newline
+S_0 = 0
+$$
+
+4. simple symetric random walk : when in random walk Xt is binary
 
  

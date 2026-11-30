@@ -27,11 +27,8 @@
 9. Seasonal Plot : x-axis seasons, y-axis magnitude
 10. ![](asset://localhost/%2Fhome%2Fravish%2FDocuments%2FScratch%20Notes%2Fassets%2FScreenshot%20from%202026-09-13%2021-13-05.png)
 11. Seasonal subseries : seprate plot for seach season
-12.  
-  ![](asset://localhost/%2Fhome%2Fravish%2FDocuments%2FScratch%20Notes%2Fassets%2FScreenshot%20from%202026-09-13%2021-15-29.png)
-13.  
-  ![](asset://localhost/%2Fhome%2Fravish%2FDocuments%2FScratch%20Notes%2Fassets%2FScreenshot%20from%202026-09-13%2021-15-29.png)
-  Scatterplot : done between 2 time-series data to find there relation
+12. ![](asset://localhost/%2Fhome%2Fravish%2FDocuments%2FScratch%20Notes%2Fassets%2FScreenshot%20from%202026-09-13%2021-15-29.png)
+13. Scatterplot : done between 2 time-series data to find there relation
 14. Correlation plot
 15. Lag plot
 16. Auto correlation : measures correlation between lagged value os TS, autocorr coefficients makes the ACF

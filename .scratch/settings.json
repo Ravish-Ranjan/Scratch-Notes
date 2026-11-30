@@ -12,15 +12,21 @@
   },
   "gitEnabled": true,
   "pinnedNoteIds": [],
-  "textDirection": null,
-  "editorWidth": "custom",
+  "textDirection": "auto",
+  "editorWidth": "wide",
   "defaultNoteName": "Untitled",
-  "interfaceZoom": 1.0,
+  "interfaceZoom": 0.95,
   "customEditorWidthPx": 1044,
   "sidebarWidthPx": null,
   "ollamaModel": "qwen3:8b",
   "foldersEnabled": true,
   "ignoredPatterns": null,
   "customColorsLight": null,
-  "customColorsDark": null
+  "customColorsDark": {
+    "accent": "#ffffff",
+    "bg-secondary": "#070707",
+    "text-muted": "#a49e99",
+    "bg": "#121212",
+    "selection": "rgba(151, 71, 252, 0.35)"
+  }
 }

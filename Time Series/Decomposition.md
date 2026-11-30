@@ -1,101 +1,114 @@
 # Decomposition
 
 1. Adjustments
-  1. population adjustment
-  2. calendar adjustment
-  3. inflation adjustment
+  1. Population adjustment
+  2. Calendar adjustment
+  3. Inflation adjustment
 2. Transformation
   1. Mathematical
-    1. power transformation : 
-      1.  
+    1. Power transformation
+      $$
+      w_t = y_t^p, \quad \text{where } p = \text{power}
+      $$
+  2. Log transformation
+    $$
+    w_t = \log(y_t)
+    $$
+    3. Inverse transformation:
+      $$
+      w_t = \frac{1}{y_t}
+      $$
+  3. Box-Cox transformation
+    3. Early Box-Cox:
+      $$
+      w_t = \begin{cases} \log(y_t), & \lambda = 0 \\ \frac{y_t^\lambda - 1}{\lambda}, & \lambda \ne 0 \end{cases}
+      $$
+      2. Modified Box-Cox:
         $$
-        w_t = y_t^p
+        w_t = \begin{cases} \log(y_t), & \lambda = 0 \\ \frac{\text{sign}(y_t) \vert{}y_t\vert{}^\lambda - 1}{\lambda}, & \lambda \ne 0 \end{cases}
+        $$
+      3. Cases
+        $$
+        \begin{align*}
+        \lambda &= 0 &\text{ : logarithmic transformation}
         \newline
-        p = power
+        \lambda &= 1 &\text{ : no transformation, only adjustment by 1}
+        \newline
+        \lambda &= 1/2 &\text{ : square root + linear transformation}
+        \newline
+        \lambda &= -1 &\text{ : inverse + 1}
+        \end{align*}
         $$
-         
-    2. log transformation :
-      1.  
-        $$
-        w_t = log(y_t)
-        $$
-    3. inverse transform : 
-      1.  
-        $$
-        w_t = \frac{1}{y_t}
-        $$
-  2. Box-Cox transformation
-    1. Easrly box-cox
-      1.  
-        $$
-        w_t = \begin{cases}  
-        log(y_t), \lambda = 0  \\
-        \frac{y_1^\lambda - 1}{\lambda}, \lambda \ne 0 \\
-        \end{cases}
-        $$
-         
-    2. Modified Box-Cox
-      1.  
-        $$
-        w_t = \begin{cases} 
-        log(y_t) , \lambda = 0 \\ 
-        \frac{sign(y_t) |y_t|^\lambda -1}{\lambda} \\ \end{cases}
-        $$
-      2. cases
-        1. lambda = 0 : logarithmic transformation
-        2. lambda = 1 : no transformations, only adjustment by 1
-        3. lambda = 1/2 : square root + linear transformation
-        4. lambda = -1 : inverse + +1
-  3. Decomposition
-    1.  
-      $$
-      Y_t = f(T_t,S_t,C_t,R_t)
-      $$
-
-```
-Yt : time series
-Tt : trend
-St : seasonality
-Ct : cyclicity
-Rt : residual
-```
-
-1. Additive Decomposition : when seasonal fluctuation doesn't vary with time series length 
-  1.  
+3. Decomposition
+  4. General form:
+    $$
+    Y_t = f(T_t, S_t, C_t, R_t)
+    $$
+    $$
+    \begin{align*}
+    Y_t &: \text{time series}
+    \newline
+    T_t &: \text{trend}
+    \newline
+    S_t &: \text{seasonality}
+    \newline
+    C_t &: \text{cyclicity}
+    \newline
+    R_t &: \text{residual}
+    \end{align*}
+    $$
+  5. Additive decomposition: Used when seasonal fluctuation doesn't vary with the level of the time series:
     $$
     Y_t = T_t + S_t + C_t + R_t
     $$
-2. Multiplication Decomposition : when seasonal pattern varies with time
-  1.  
+  6. Multiplicative decomposition: Used when the seasonal pattern varies with the level of the time series:
     $$
-    Y_t = T_t * S_t * C_t * R_t
+    Y_t = T_t \times S_t \times C_t \times R_t
     $$
-3. Seasonal adjusted
-  1. additive
-    $$
-    Y_t - S_t
-    $$
-  2. multiplicative
-    $$
-    \frac{Y_t}{S_t}
-    $$
-4. Finding trend
-  1. we can use moving avg m-MA : order m moving aveg. where m is window size
-    1. odd window size : no worry m-MA
-    2. even window size : which size to choose more??
-      1. do both and take avg 2-m-MA
-      2. here end ones are 1/2m weighted and other middle ones are 1/m giving total m/m = 1 weight 
-    3. end k points gets missing where m = 2k + 1 for odd
-    4. if m is size of season or cycle it removes that respecivly
-    5. weighted moving avg : a weight is assigned to terms in window while [avg.ing](http://avg.ing)
-      1. weights are symetric around window and sum to 1
-5. decomposition additive
-  1. use m-MA to find trend 1-m-MA if m is even
-    1. detrend by removing it from Yt
-  2. for season 
-    1. take avg of a season point for all repeasting seasons  
-    2. now you have a vector of avgs of size m : mean center them (0 for additive , 1 for multiplicative)
-    3. remove from trend adjusted Yt to get residual or cycle + residual
-  3.  
+  7. Seasonally adjusted:
+    5. Additive
+      $$
+      Y_t - S_t
+      $$
+    6. Multiplicative:
+      $$
+      \frac{Y_t}{S_t}
+      $$
+  8. Finding trend:
+    6. We can use moving average 
+      $$
+      \text{m-MA} \text{: order-m moving average, where m is the window size.}
+      $$
+      7. Odd window size: No worry, use 
+        $$
+        m\text{-MA}
+        $$.
+      4. Even window size: Which side to choose more?
+        5. Do both and take the average: 
+          $$
+           2 \times m\text{-MA}
+          $$
+          $$
+          \begin{align*}
+          \text{Here, the end points are weighted by : } &\frac{1}{2m} \newline 
+          \text{and the middle points are weighted by : } &\frac{1}{m} \newline 
+          \text{giving a total weight of : } &2*\frac{1}{2m} + (m-1)*\frac{1}{m} = 1. \newline
+          \text{end k points get missing, where : } &m = 2k + 1 \text{ for odd m.}
+          \end{align*}
+          $$
+    8. If $m$ is the size of a season or cycle, it removes that component respectively.
+  9. Weighted moving average: A weight is assigned to terms in the window while averaging.
+    - Weights are symmetric around the window and sum to 1.
+
+  6. Additive decomposition steps:
+    7. Use 
+      $$
+      m\text{-MA} \text{ to find trend }( 2 \times m\text{-MA} \text{ if m is even}).
+      $$
+    8. Detrend by removing it from original data
+    9. For season:
+    10. Take the average of a seasonal point across all repeating seasons.
+    11. Now you have a vector of averages of size $m$: mean-center them ($0$ for additive, $1$ for multiplicative).
+    12. Remove from trend-adjusted $Y_t$ to get residual (or cycle + residual).
 
  
