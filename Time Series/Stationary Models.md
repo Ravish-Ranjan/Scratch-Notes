@@ -9,10 +9,14 @@
 2. It tells that the current value is dependent on past values.
 3. If p=1:
   1. Y_t is stationary if:
-  2. -1 < \phi_1 < 1.
+    $$
+    -1 < \phi_1 < 1
+    $$
 4. If p=2:
   1. Y_t is stationary if:
-  2. -1 < \phi_2,\quad \phi_1+\phi_2 < 1,\quad \phi_2-\phi_1 < 1.
+    $$
+    -1 < \phi_2,\quad \phi_1+\phi_2 < 1,\quad \phi_2-\phi_1 < 1
+    $$
 5. Expected value of AR(p):
   $$
   E(AR(p))=\frac{c}{1-\sum \phi_i}
@@ -66,7 +70,6 @@
     =\frac{\gamma_k}{\gamma_0}
     =\operatorname{Corr}(Y_t,Y_{t-k})
   $$
-    
   $$
   \rho_k=
     \begin{cases}
@@ -82,7 +85,6 @@
   $$
   ARMA(p,q):
   $$
-    
   $$
   Y_t=\sum_{i=1}^{p}\phi_iY_{t-i}
     -e_t-\sum_{j=1}^{q}\Theta_j e_{t-j}
