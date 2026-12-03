@@ -23,10 +23,10 @@
   "ignoredPatterns": null,
   "customColorsLight": null,
   "customColorsDark": {
+    "accent": "#ffffff",
     "selection": "rgba(151, 71, 252, 0.35)",
     "text-muted": "#a49e99",
     "bg-secondary": "#070707",
-    "accent": "#ffffff",
     "bg": "#121212"
   }
 }
