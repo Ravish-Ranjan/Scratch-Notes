@@ -115,16 +115,7 @@ E(x)    22 25 20 18  0  0 11
 Message  W  Z  U  S  A  A  L
 ```
 
-1. RSA algo
-  1. asymetric encrtption : both encryption and decryption key is different
-  2. take 2 large prime no. , p and q
-  3. n = p * q
-  4. phi(n) = (p-1) * (q-1)
-  5. public key = e
-    1. 1 < e < phi(n)
-    2. gcd(e,phi(n)) = 1
-  6. private key = multiplicate inverse of e in mod phi(n)
-2. Chineese remainder theorem   x = a (mod m) = b (mod n) = c (mod o)
+1. Chineese remainder theorem   x = a (mod m) = b (mod n) = c (mod o)
   1. theorem to find a number if the remainders are given when the number is divided by some other numbers
   2. applicable when all divisors pair have gcd = 1
     1. gcd(m,n) = gcd(m,o) = gcd(n,o) = 1
