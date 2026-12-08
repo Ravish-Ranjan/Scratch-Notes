@@ -1,5 +1,9 @@
 # RSA & Elgamal
 
+### RSA
+
+based on prime producion factorization problem
+
 each user has 2 sets
 
 public : {e,n}
@@ -48,5 +52,40 @@ c^d &= (m * 1) {\% n} ; gcd(m,n) = 1 \text{ cause n is multiple of primes}\newli
 c^d &= m(\% n)
 \end{align*}
 $$
+
+### Elgamal
+
+based on discrete log problem
+
+1. take prime p
+2. take primitive root og p : g
+  1.  
+    $$
+    g^i (\% p) \in {1, 2, 3 \dots p-1}
+    $$
+     
+3. take 1 < d < p-1 as private no.
+4. calculate public no. 
+  1.  
+    $$
+    e = g^d (\% p)
+    $$
+5. private : {d}
+6. public : {p,g,e}
+
+```
+encryption:
+    b = random no. < p, gcd(b,p-1) = 1
+    c1 = g^b (mpd p)
+    c2 = m*(e^b) (mod p)
+    encrypted : {c1,c2}
+```
+
+```
+decryption:
+    x = c1^d (mod p)
+    m = c2*(x^p-2) (mod p)
+    decrypted : m
+```
 
  
