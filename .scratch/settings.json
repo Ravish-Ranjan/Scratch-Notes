@@ -24,9 +24,9 @@
   "customColorsLight": null,
   "customColorsDark": {
     "accent": "#ffffff",
-    "selection": "rgba(151, 71, 252, 0.35)",
-    "bg": "#121212",
     "bg-secondary": "#070707",
-    "text-muted": "#a49e99"
+    "selection": "rgba(151, 71, 252, 0.35)",
+    "text-muted": "#a49e99",
+    "bg": "#121212"
   }
 }
