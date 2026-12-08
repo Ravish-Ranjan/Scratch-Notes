@@ -37,7 +37,7 @@
   1. after expansion you got 48 bit data,
   2. xor it with 48 bit key
 3. substitution
-  1. divide 48 bits into 6 bit blocks 
+  1. divide 48 bits into 6 bit blocks
   2. converting 6 bit input to 4 bit output
   3. select row (outer 2 bits out of 6)
   4. select col (inner 4 bits out of 6)
@@ -86,7 +86,7 @@ steps
 2. addition
   1. xor state with key(128)
 3. substitution
-  1. S-box byte substitution 
+  1. S-box byte substitution
   2. to get the s-box we first get multiplicative inverse of a rijndeal's field no.
 
 
@@ -102,13 +102,13 @@ steps
 
 
 1. then aphine cipher that binary polynomial (8 bits) with a = above matrix and b = [1,1,0,0,0,1,1,0]
-2. shifting 
+2. shifting
   1. shift each row by varyying no of bytes
   2. ith row is shifted left i-1 times
   3. but in 256 block size varient only the shifting is 0,1,3,4
 3. mix-col
   1. each col is multiplied by fixed polynomial
-  2. for encryption its 
+  2. for encryption its
 
 
 | 2   | 3   | 1   | 1   |
@@ -159,5 +159,14 @@ subword = substitute using s-box
 rcon = word(32) different for different round
        1,2,4,8,16,32,64,126,27,54....
 ```
+
+mode of operations AES when data is more thatn 128 bits
+
+1. Electronic CodeBlock : each block with same key independently
+2. Cipher block chaining : cipher = plaintext xor previous cipher , padding required
+3. cipher feedback : cipher = plain xor E(previous cipher), padding not required
+4. output feedback : output = E(previous output) ,cipher = plaintext xor current output, padding note required
+5. counter mode : cipher = plain xor E(counter_i)
+6. galio counter mode : counter mode + authentication + integraty
 
  
