@@ -3,27 +3,19 @@
 1. if
 
 $$
-a,b,c \in Z \newline
-b != 0 \text{ and } a/b=c
-\newline
-\therefore b|a
+a,b,c \in Z \newline b != 0 \text{ and } a/b=c \newline \therefore b|a
 $$
 
 2. if
 
 $$
-a = b(mod n) \text{ and } c = d(mod n)
-\newline
-\therefore a+c = b+d(mod n) \newline
-ac = bd(mod n)
+a = b(mod n) \text{ and } c = d(mod n) \newline \therefore a+c = b+d(mod n) \newline ac = bd(mod n)
 $$
 
 3. if
 
 $$
-a = b (mod n) 
-\newline
-am = bm(modn)
+a = b (mod n) \newline am = bm(modn)
 $$
 
 4. Prime no. theorem
@@ -40,38 +32,35 @@ $$
   1. generator : one element of the set on which applying the operator gives other elements
 8. sub-group : when generator can only generate some elements of a set
 9. non-cyclic group : when any element can't generate others element of the set
-  1. Theorem 1 : no. of generators of <Z_n,n>
-    $$
-    phi(n) = n\prod_{gcd(p,n) = 1, p<n}(1-\frac{1}{p})
-    $$
-  2. Theorem 2 : g is a generator for <Z_n,n> if 
-  3.  
-    $$
-    g^{\frac{n-1}{k}} \ne 1 (mod n)
-    \newline
-    k : \text{ prime}
-    \newline
-    gcd(n-1,k) \ne 1
-    $$
-     
+  1. Theorem 1 : no. of generators of <Zn, n>
+
+$$
+phi(n) = n\prod_{gcd(p,n) = 1} (1- \frac{1}{p})
+$$
+
+2. Theorem 2 : to check if g is a generator
+
+$$
+g^{\frac{n-1}{k}} \ne 1 (mod n) \newline k : \text{ prime} \newline gcd(n-1,k) \ne 1
+$$
+
 10. group isomorphism
-  1. take 2 groups, say G = <A,^>, H = <B,;>
-  2. both groups are called isomorphic when there is a bijective(one-one, and onto) function from G->H
-  3. f(a^b) = f(a) ; f(b)        a,b is in G's set
-11. abelian group : { 
-  1. group : { 
-    1. monoid : { 
-      1. semi-group : { 
-        1. groupoid : closure 
-        2. } + associativity 
-      2. } + identity 
-    2. } + invertability 
-  2. } + commutativity
-12. Ring : a set with 2 operators (+,*) such that
-  1. set is `abelian group` over addition
-  2. set is `monoid` over multiplication + distributive with addition (a*(b+c) = a*b + a*c)
-13. Field : ring + abelian group over mulitplication (excluding 0 cause infinity is not good)
-  1. finite fields : field with finite elements
+  1. take 2 groups, say G = , H = 2. both groups are called isomorphic when there is a bijective(one-one, and onto) function from G->H
+  2. f(a^b) = f(a) ; f(b) a,b is in G's set
+11. abelian group : {
+  1. group : {
+    1. monoid : {
+      1. semi-group : {
+        1. groupoid : closure
+      2. } + associativity
+    2. } + identity
+  2. } + invertability
+12. } + commutativity
+13. Ring : a set with 2 operators (+,x) such that 
+  1. set is `abelian group` over addition 
+  2. set is `monoid` over multiplication + distributive with addition (a*(b+c) = a*b + a*c) 
+14. Field : ring + abelian group over mulitplication (excluding 0 cause infinity is not good) 
+  1. finite fields : field with finite elements 
   2. no. of elements in a field is always a prime no. or power of prime no.
 
  
